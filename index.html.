@@ -1,0 +1,275 @@
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Una promesa para Ashley 💗</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #fff0f6;
+  color: #874b65;
+  font-family: Georgia, serif;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.flowers {
+  font-size: 32px;
+  line-height: 1.8;
+  padding: 12px;
+  letter-spacing: 5px;
+}
+
+header {
+  padding: 30px 15px;
+}
+
+h1 {
+  font-size: clamp(35px, 9vw, 55px);
+  color: #d65c91;
+  margin: 15px 0;
+}
+
+.subtitle {
+  font-style: italic;
+  font-size: 17px;
+}
+
+.card {
+  background: rgba(255,255,255,.75);
+  border: 2px solid #f5c4d8;
+  border-radius: 25px;
+  padding: 30px 22px;
+  max-width: 650px;
+  width: 90%;
+  margin: 25px auto;
+  box-shadow: 0 8px 25px #eab5ca55;
+}
+
+h2 {
+  color: #d65c91;
+  font-size: 29px;
+}
+
+p {
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+.flower-border {
+  font-size: 27px;
+  margin: 20px 0;
+  line-height: 2;
+}
+
+button {
+  border: none;
+  background: #e987ad;
+  color: white;
+  padding: 15px 25px;
+  font-size: 17px;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 5px 15px #d65c9155;
+}
+
+button:active {
+  transform: scale(.96);
+}
+
+.surprise {
+  display: none;
+  padding: 25px 12px;
+  animation: appear 1.5s ease;
+}
+
+.box-ring {
+  font-size: 100px;
+  animation: float 2s infinite ease-in-out;
+}
+
+.ring {
+  font-size: 95px;
+  animation: appear 2s ease;
+}
+
+.hidden {
+  display: none;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes float {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+footer {
+  padding: 30px;
+  color: #c16b8e;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="flowers">
+    🌷 🌼 🌹 🌿 🌷 🌼 🌹
+  </div>
+
+  <h1>Para el amor de mi vida</h1>
+
+  <p class="subtitle">
+    Una pequeña promesa escrita con todo mi corazón ♡
+  </p>
+
+  <div class="flowers">
+    🌹 🌼 🌷 🌿 🌼 🌷 🌹
+  </div>
+</header>
+
+<section class="card">
+
+  <h2>Mi amor, Ashley ♡</h2>
+
+  <div class="flower-border">
+    🌷 🌼 🌹 🌼 🌷
+  </div>
+
+  <p>
+    Mi niña bonita, quiero que sepas lo muchísimo
+    que te amo y lo importante que eres en mi vida.
+    Desde que llegaste, te convertiste en una persona
+    con la que quiero compartir mis alegrías,
+    mis sueños y mis momentos más especiales.
+  </p>
+
+  <p>
+    No puedo prometerte que todos los días serán
+    perfectos, pero sí puedo decirte que tengo
+    muchísimas ganas de construir algo bonito contigo.
+    Quiero que podamos crecer, aprender, apoyarnos
+    y cumplir nuestros sueños juntos.
+  </p>
+
+  <p>
+    Cuando pienso en mi futuro, me hace mucha ilusión
+    imaginarte a mi lado. Imagino viajes, risas,
+    abrazos, una casita y muchísimos recuerdos
+    que algún día podamos contar.
+  </p>
+
+  <p>
+    No quiero que estas palabras sean solamente
+    palabras bonitas. Quiero que representen
+    lo que siento por ti y las ganas que tengo
+    de cuidar este amor.
+  </p>
+
+  <div class="flower-border">
+    🌹 🌷 🌼 🌿 🌹
+  </div>
+
+  <h2>Y tengo algo para ti...</h2>
+
+  <p>
+    Hay una pequeña sorpresa que preparé
+    pensando en nosotros y en todo lo bonito
+    que sueño vivir contigo.
+  </p>
+
+  <button onclick="showGift()">
+    Abrir mi sorpresa 💗
+  </button>
+
+</section>
+
+<section class="card surprise" id="surprise">
+
+  <h2>Una promesa para nosotros...</h2>
+
+  <div class="box-ring" id="gift">
+    🎁
+  </div>
+
+  <p id="giftText">
+    Tengo algo que quiero entregarte...
+  </p>
+
+  <button onclick="openRing()" id="openButton">
+    Abrir la cajita 💍
+  </button>
+
+  <div id="final" class="hidden">
+
+    <div class="ring">💍</div>
+
+    <h2>¿Aceptas mi promesa, Ashley?</h2>
+
+    <p>
+      Este anillo simboliza mi deseo de construir
+      un futuro contigo, de seguir eligiéndonos,
+      crecer juntos y algún día poder cumplir
+      ese sueño de caminar hacia un mismo futuro.
+    </p>
+
+    <h2>Te amo muchísimo ♡</h2>
+
+    <div class="flower-border">
+      🌷 🌹 🌼 🌹 🌷
+    </div>
+
+    <p>
+      Con todo mi amor, para mi niña bonita.
+      Hoy, mañana y en cada nuevo capítulo
+      que nos quede por vivir.
+    </p>
+
+  </div>
+
+</section>
+
+<footer>
+  Hecho con muchísimo amor para Ashley ♡
+  <br>🌷 🌼 🌹
+</footer>
+
+<script>
+
+function showGift() {
+  document.getElementById("surprise").style.display = "block";
+  document.getElementById("surprise").scrollIntoView({
+    behavior: "smooth"
+  });
+}
+
+function openRing() {
+  document.getElementById("gift").innerHTML = "💝";
+  document.getElementById("giftText").innerHTML =
+    "Esta pequeña cajita guarda una promesa muy especial...";
+
+  document.getElementById("final").classList.remove("hidden");
+  document.getElementById("openButton").style.display = "none";
+
+  document.getElementById("final").scrollIntoView({
+    behavior: "smooth"
+  });
+}
+
+</script>
+
+</body>
+</html>
